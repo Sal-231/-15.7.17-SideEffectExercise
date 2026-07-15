@@ -1,0 +1,11 @@
+div:focus{
+    text-shadow: 0px 0px 24px white;
+}
+
+.Star-Emoji{
+    font-size: 25px;
+}
+
+.Star-Emoji:hover{
+    cursor: pointer;
+}
